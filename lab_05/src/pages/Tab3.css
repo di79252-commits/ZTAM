@@ -1,0 +1,17 @@
+
+.slajdy {
+  height: 300px;
+  width: 100%;
+}
+
+.slide-content {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  background: var(--ion-color-light);
+  color: var(--ion-color-dark);
+}
