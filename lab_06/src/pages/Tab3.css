@@ -1,0 +1,14 @@
+
+.krok {
+  width: 100%;
+  text-align: left;
+  padding: 10px;
+}
+
+.formularz {
+  width: 100%;
+}
+
+.formularz .swiper-slide {
+  height: auto;
+}
